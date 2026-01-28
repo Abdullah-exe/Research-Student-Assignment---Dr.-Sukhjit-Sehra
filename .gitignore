@@ -1,0 +1,8 @@
+__pycache__/
+
+venv2/
+.vscode/
+
+checkpoints/*.pth
+checkpoints/*.pt
+checkpoints/*.ckpt
